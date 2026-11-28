@@ -3,7 +3,7 @@ import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 import { UserType } from "./usersSlice";
 import { RootState } from "..";
 
-const tasks_storage = localStorage.getItem(TASKS_STORAGE);
+const tasks_storage = typeof window !== "undefined" ? localStorage.getItem(TASKS_STORAGE) : null;
 
 export interface TaskType {
     id: string;

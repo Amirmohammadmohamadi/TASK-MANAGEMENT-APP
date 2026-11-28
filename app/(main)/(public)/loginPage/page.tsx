@@ -32,6 +32,7 @@ const LoginPage = () => {
             alert("your login was successfully");
             const authInformation : AuthType = {status:"authenticated" , username , date: `this user authenticated in ${new Date()}`}
             localStorage.setItem(AUTH_STORAGE,JSON.stringify(authInformation));
+            document.cookie = `auth_token=${parseInt(String(Math.random()*100))}; path=/; max-age=86400 SamSite=Lax`;
             setAuth(authInformation);
             router.push("/dashboard");
         } else {

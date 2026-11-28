@@ -4,12 +4,12 @@ import styles from "./signupPage.module.scss";
 import * as Yup from "yup";
 import { yupResolver } from "@hookform/resolvers/yup";
 import { useDispatch } from "react-redux";
-import { addUser } from "@/components/redux/slices/usersSlice";
 import { generateId } from "@/utilities/generateId";
 import React, { useState } from "react";
 import { ShowPassType } from "../loginPage/page";
 import { FaEye, FaEyeSlash } from "react-icons/fa";
 import { useRouter } from "next/navigation";
+import { addUser } from "@/redux/slices/usersSlice";
 
 const signupFormSchema = Yup.object({
     username: Yup.string().required().min(4),

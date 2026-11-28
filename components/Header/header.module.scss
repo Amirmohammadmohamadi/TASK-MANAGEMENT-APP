@@ -39,6 +39,7 @@
             position: relative;
             font-weight: 500;
             transition: background-color 200ms linear;
+            color: black;
 
             &:hover {
                 background-color: #cccccc94;
@@ -92,6 +93,7 @@
                 p {
                     cursor: pointer;
                     padding: 5px 15px;
+                    color: black;
 
                     &:hover {
                         background-color: #3231316d;

@@ -33,6 +33,7 @@ const Header = () => {
                 className={styles.userIconWrapper} 
                 onClick={() => {
                     setAuth({status: "not authenticated"});
+                    document.cookie = `auth_token=0; path=/; max-age=0`;
                     localStorage.removeItem(AUTH_STORAGE);
                     router.push("/loginPage")
                 }}>

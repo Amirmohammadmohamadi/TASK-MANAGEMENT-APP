@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import ThemeContextProvider from "@/context/theme";
-import MainLayout from "./layouts/mainLayout.tsx/layout";
 import { AuthContextProvider } from "@/context/Auth";
 import "./globals.css";
 
@@ -22,9 +21,7 @@ export default function RootLayout({
       >
         <ThemeContextProvider>
           <AuthContextProvider>
-              <MainLayout>
                 {children}
-              </MainLayout>
           </AuthContextProvider>
         </ThemeContextProvider>
       </body>

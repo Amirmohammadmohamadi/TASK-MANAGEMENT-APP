@@ -1,9 +1,10 @@
+"use client";
 import { createSlice, PayloadAction } from "@reduxjs/toolkit";
 import { RootState } from "..";
 import { USERS_STORAGE } from "@/constants";
 import { TaskType } from "./tasksSlice";
 
-const users_storage = localStorage.getItem(USERS_STORAGE);
+const users_storage = typeof window !== "undefined" ? localStorage.getItem(USERS_STORAGE) : null;
 
 export interface UserType {
     id: string;

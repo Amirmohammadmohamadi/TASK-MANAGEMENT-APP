@@ -15,7 +15,7 @@ type AuthContextType = {
 const AuthContext = createContext<AuthContextType | null>(null);
 
 const initialize : () => AuthType = () => {
-    const auth_storage = localStorage.getItem(AUTH_STORAGE);
+    const auth_storage = typeof window !== "undefined" ? localStorage.getItem(AUTH_STORAGE) : null;
     if(auth_storage) {
         return JSON.parse(auth_storage);
     }
